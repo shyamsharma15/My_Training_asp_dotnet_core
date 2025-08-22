@@ -1,0 +1,522 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{480ABA6B-FDF9-491E-AB33-3C9101AF7E61}|MVCExample\\MVCExample.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\mvcexample\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480ABA6B-FDF9-491E-AB33-3C9101AF7E61}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480ABA6B-FDF9-491E-AB33-3C9101AF7E61}|MVCExample\\MVCExample.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\mvcexample\\migrations\\20250821064109_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480ABA6B-FDF9-491E-AB33-3C9101AF7E61}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\migrations\\20250821064109_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480ABA6B-FDF9-491E-AB33-3C9101AF7E61}|MVCExample\\MVCExample.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\mvcexample\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{480ABA6B-FDF9-491E-AB33-3C9101AF7E61}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480ABA6B-FDF9-491E-AB33-3C9101AF7E61}|MVCExample\\MVCExample.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\mvcexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480ABA6B-FDF9-491E-AB33-3C9101AF7E61}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480ABA6B-FDF9-491E-AB33-3C9101AF7E61}|MVCExample\\MVCExample.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\mvcexample\\data\\ecomcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480ABA6B-FDF9-491E-AB33-3C9101AF7E61}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\data\\ecomcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480ABA6B-FDF9-491E-AB33-3C9101AF7E61}|MVCExample\\MVCExample.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\mvcexample\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480ABA6B-FDF9-491E-AB33-3C9101AF7E61}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\data\\ecomcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\data\\ecomcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\categories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\categories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\products\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\products\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\products\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\products\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\products\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\products\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\products\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\products\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\categories\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\categories\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\categories\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\categories\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\categories\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\categories\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\categories\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\categories\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\pages\\categories\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\categories\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\migrations\\20250818061940_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\migrations\\20250818061940_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|c:\\users\\hp\\source\\repos\\corerazorapp\\corerazorapp\\mongodbsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B7B180-BE19-4564-AC03-08BFC61D8B2A}|coreRazorApp\\coreRazorApp.csproj|solutionrelative:corerazorapp\\mongodbsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20250821064109_first.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\MVCExample\\Migrations\\20250821064109_first.cs",
+              "RelativeDocumentMoniker": "MVCExample\\Migrations\\20250821064109_first.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\MVCExample\\Migrations\\20250821064109_first.cs",
+              "RelativeToolTip": "MVCExample\\Migrations\\20250821064109_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T06:41:09.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\MVCExample\\appsettings.json",
+              "RelativeDocumentMoniker": "MVCExample\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\MVCExample\\appsettings.json",
+              "RelativeToolTip": "MVCExample\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-07T19:43:41.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\MVCExample\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "MVCExample\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\MVCExample\\Models\\Category.cs",
+              "RelativeToolTip": "MVCExample\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T09:31:56.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\MVCExample\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "MVCExample\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\MVCExample\\Models\\Product.cs",
+              "RelativeToolTip": "MVCExample\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T09:31:34.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\MVCExample\\Program.cs",
+              "RelativeDocumentMoniker": "MVCExample\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\MVCExample\\Program.cs",
+              "RelativeToolTip": "MVCExample\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T09:27:17.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "coreRazorApp\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Models\\Product.cs",
+              "RelativeToolTip": "coreRazorApp\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T04:41:21.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EcomContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\MVCExample\\Data\\EcomContext.cs",
+              "RelativeDocumentMoniker": "MVCExample\\Data\\EcomContext.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\MVCExample\\Data\\EcomContext.cs",
+              "RelativeToolTip": "MVCExample\\Data\\EcomContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T09:30:25.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "coreRazorApp\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Models\\Category.cs",
+              "RelativeToolTip": "coreRazorApp\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T04:40:38.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Categories\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Index.cshtml",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T07:46:15.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EcomContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Data\\EcomContext.cs",
+              "RelativeDocumentMoniker": "coreRazorApp\\Data\\EcomContext.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Data\\EcomContext.cs",
+              "RelativeToolTip": "coreRazorApp\\Data\\EcomContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T05:44:54.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Categories\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T07:46:13.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Details.cshtml",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Categories\\Details.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Details.cshtml",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Categories\\Details.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T07:46:14.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Categories\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T07:46:14.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Program.cs",
+              "RelativeDocumentMoniker": "coreRazorApp\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Program.cs",
+              "RelativeToolTip": "coreRazorApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T06:00:34.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Categories\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Create.cshtml",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T07:45:51.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Products\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Index.cshtml.cs",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Products\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T07:50:12.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Index.cshtml",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T07:50:12.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Products\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Delete.cshtml.cs",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Products\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T07:50:12.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Delete.cshtml",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T07:50:11.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Products\\Details.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Details.cshtml",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Products\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T07:50:11.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Products\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Edit.cshtml.cs",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Products\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T07:50:11.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Edit.cshtml",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T07:50:10.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Products\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Create.cshtml.cs",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Products\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T07:50:10.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Products\\Create.cshtml",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T07:50:09.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Categories\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Index.cshtml.cs",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Categories\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T07:46:15.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Categories\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Delete.cshtml.cs",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Categories\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T07:46:14.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Categories\\Details.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Details.cshtml.cs",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Categories\\Details.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T07:46:14.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Categories\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Edit.cshtml.cs",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Categories\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T07:46:13.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "coreRazorApp\\Pages\\Categories\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Pages\\Categories\\Create.cshtml.cs",
+              "RelativeToolTip": "coreRazorApp\\Pages\\Categories\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T07:46:11.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20250818061940_first.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Migrations\\20250818061940_first.cs",
+              "RelativeDocumentMoniker": "coreRazorApp\\Migrations\\20250818061940_first.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\Migrations\\20250818061940_first.cs",
+              "RelativeToolTip": "coreRazorApp\\Migrations\\20250818061940_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T06:19:47.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MongoDBSettings.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\MongoDBSettings.cs",
+              "RelativeDocumentMoniker": "coreRazorApp\\MongoDBSettings.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\coreRazorApp\\coreRazorApp\\MongoDBSettings.cs",
+              "RelativeToolTip": "coreRazorApp\\MongoDBSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:17:19.647Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
